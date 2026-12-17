@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://patricelaucht-bot.github.io/gunnar-loetzke/sitemap.xml
